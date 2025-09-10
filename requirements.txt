@@ -1,0 +1,2 @@
+exafmm @ git+https://github.com/exafmm/exafmm-t.git@ed6d0ecc3f72b43d4945bfa2c1f3cdd1b5a5dbaa
+numpy==2.3.3
